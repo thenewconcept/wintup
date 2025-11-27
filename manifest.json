@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Wint Sort Information",
+  "name": "Wint Fixup",
   "version": "1.7",
-  "description": "Sorts the Information column alphabetically in Wint tables.",
+  "description": "Fixes stuff and improves the Wint experience. Sorts the Information column alphabetically in Wint 'saknat underlag' tables.",
   "content_scripts": [
     {
       "matches": ["https://app.wint.se/*"],
