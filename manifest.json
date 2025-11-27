@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Wint Sort Information",
+  "version": "1.7",
+  "description": "Sorts the Information column alphabetically in Wint tables.",
+  "content_scripts": [
+    {
+      "matches": ["https://app.wint.se/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
