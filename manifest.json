@@ -1,12 +1,17 @@
 {
   "manifest_version": 3,
   "name": "Wint Fixup",
-  "version": "1.7",
+  "version": "0.1.7",
   "description": "Fixes stuff and improves the Wint experience. Sorts the Information column alphabetically in Wint 'saknat underlag' tables.",
   "content_scripts": [
     {
-      "matches": ["https://app.wint.se/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://app.wint.se/*",
+        "https://v2.wint.se/*"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ]
